@@ -1,6 +1,8 @@
 # self-balancing-robot
 Modelling and control of a self-balancing robot in MATLAB/Simulink, developed as a bachelor thesis.
 
+![Self-balancing robot](media/self-balancing-robot.jpg)
+
 The project consisted of:
 - Chassis design and components choice
 - Modelling of the physical system to obtain its mathematical model
