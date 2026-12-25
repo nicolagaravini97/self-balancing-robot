@@ -10,10 +10,16 @@ The project consisted of:
 - Implementation of the control system in Matlab Simulink
 - Testing and reinforcing the control system to withstand disturbances
 
-<div align="center">
-  <video src="https://github.com/user-attachments/assets/f04b3116-581c-4e10-b61b-07076ef79714" width="400" controls></video>
-  <video src="https://github.com/user-attachments/assets/bb151e18-c132-403a-82d7-462965051efc" width="400" controls></video>
-</div>
+<table align="center">
+  <tr>
+    <td width="50%">
+      <video src="https://github.com/user-attachments/assets/f04b3116-581c-4e10-b61b-07076ef79714" controls></video>
+    </td>
+    <td width="50%">
+      <video src="https://github.com/user-attachments/assets/bb151e18-c132-403a-82d7-462965051efc" controls></video>
+    </td>
+  </tr>
+</table>
 
 ## Contents
 
